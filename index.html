@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Промпт-инжиниринг для клиентского сервиса — согласование МК</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+  <div class="bg-abstract bg-abstract--1" aria-hidden="true"></div>
+  <div class="bg-abstract bg-abstract--2" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo logo--rtk" href="https://afisha-university.rt.ru/ai_mentor" target="_blank" rel="noopener" aria-label="Онлайн-университет и Точка роста">
+        <img src="https://static.tildacdn.com/tild3266-3732-4363-a134-633665393335/Group_2087331510.svg" width="325" height="40" alt="Онлайн-университет и Точка роста">
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="#brief">Бриф</a>
+        <a href="#scenario">Сценарий</a>
+        <a href="#bonus">Бонусы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">
+        <span class="theme-toggle__icon theme-toggle__icon--sun">С</span>
+        <span class="theme-toggle__icon theme-toggle__icon--moon">Т</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__badge">Запрос №3 · Согласование с бизнес-заказчиком</div>
+        <h1 class="hero__title">Промпт-инжиниринг для&nbsp;клиентского сервиса</h1>
+        <p class="hero__subtitle">От теории LLM к созданию ИИ-ассистентов в&nbsp;Нейрошлюзе</p>
+        <div class="hero__meta">
+          <div class="meta-card"><span class="meta-card__label">Длительность</span><span class="meta-card__value">1,5 часа</span></div>
+          <div class="meta-card"><span class="meta-card__label">Формат</span><span class="meta-card__value">Онлайн · 2 потока</span></div>
+          <div class="meta-card"><span class="meta-card__label">Аудитория</span><span class="meta-card__value">34 человека</span></div>
+          <div class="meta-card"><span class="meta-card__label">Платформа</span><span class="meta-card__value">Нейрошлюз</span></div>
+        </div>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#brief">Смотреть бриф</a>
+          <a class="btn btn--ghost" href="#scenario">Сценарий МК</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTRUCTOR -->
+    <section class="section instructor" id="instructor">
+      <div class="container">
+        <div class="instructor__card">
+          <img class="instructor__photo" src="images/svetlana-new.png" width="120" height="120" alt="Светлана Безверхая — ИИ-проводник">
+          <div class="instructor__body">
+            <span class="section-tag">ИИ-проводник</span>
+            <h2 class="instructor__name">Светлана Безверхая</h2>
+            <p class="instructor__role">Менеджер проектов</p>
+            <div class="tags">
+              <span class="tag">Промпт-инжиниринг</span>
+              <span class="tag">ИИ-ассистенты и агенты</span>
+            </div>
+            <p class="instructor__bio">Уже два года общаюсь с нейросетями ежедневно. Обучила промптингу и ИИ-агентам в Нейрошлюзе более 1500 коллег. Моё секретное оружие — личный «промпт-бук», который сокращает неделю разработки обучения до пары дней.</p>
+            <blockquote class="instructor__quote">«ИИ не заменит людей, а их заменят люди, использующие ИИ»</blockquote>
+            <button class="btn btn--outline btn--sm" type="button" data-modal="mentorModal">Подробнее о проводнике</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRIEF -->
+    <section class="section" id="brief">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">01 · Бриф запроса</span>
+          <h2>Что просит бизнес-заказчик</h2>
+          <p class="section-desc">Структурированный запрос на мастер-класс для команды клиентского сервиса и MNP</p>
+        </div>
+
+        <div class="accordion" id="briefAccordion">
+          <details class="accordion__item" open>
+            <summary class="accordion__trigger">
+              <span class="accordion__icon">01</span>
+              <span>Контекст и тема мастер-класса</span>
+              <span class="accordion__chevron"></span>
+            </summary>
+            <div class="accordion__body">
+              <p><strong>Тема:</strong> «Промпт-инжиниринг для клиентского сервиса: от теории LLM к созданию ИИ-ассистентов»</p>
+              <p><strong>Контекст:</strong> Сотрудники поддержки и обработки заявок (телеком-сфера, MNP-процессы, работа с абонентами и внутренними менеджерами). Задача — научить команду правильно формулировать запросы к ИИ для автоматизации рутинных операций: генерация ответов, перефразирование технических терминов для клиентов, анализ заявок, создание шаблонов коммуникаций. Также важно дать понимание принципов работы LLM и правил безопасного использования (ПДн, проверка фактов).</p>
+            </div>
+          </details>
+
+          <details class="accordion__item">
+            <summary class="accordion__trigger">
+              <span class="accordion__icon">02</span>
+              <span>Образовательная цель (SMART)</span>
+              <span class="accordion__chevron"></span>
+            </summary>
+            <div class="accordion__body">
+              <p>К концу 1,5-часовой сессии участник сможет:</p>
+              <ul class="check-list">
+                <li>Объяснять своими словами, как работает LLM, что такое токены и контекстное окно, и как это влияет на качество ответа</li>
+                <li>Применять 3 ключевые техники промптинга: формулу «Роль–Контекст–Задача–Формат», декомпозицию сложных задач и Few-Shot</li>
+                <li>Составлять системные промпты и самостоятельно создавать ИИ-ассистента/агента с подключением Базы знаний в Нейролабе</li>
+              </ul>
+              <div class="info-box">
+                <strong>SMART:</strong> Specific/Relevant — заточено под задачи поддержки; Measurable — проверяется через итоговый список инсайтов и создание тестового ассистента; Achievable — укладывается в 1,5 часа; Time-bound — фиксируется к концу занятия.
+              </div>
+            </div>
+          </details>
+
+          <details class="accordion__item">
+            <summary class="accordion__trigger">
+              <span class="accordion__icon">03</span>
+              <span>Портрет аудитории</span>
+              <span class="accordion__chevron"></span>
+            </summary>
+            <div class="accordion__body">
+              <p><strong>Роль:</strong> Специалисты клиентской поддержки, операторы обработки заявок, менеджеры регионов, сотрудники отделов MNP (много сменных сотрудников).</p>
+              <p><strong>Уровень:</strong> Преимущественно начальный/базовый, небольшая доля условно продвинутых. Опыт работы с ИИ минимальный или несистемный.</p>
+              <div class="pain-grid">
+                <div class="pain-card">«Тратим много времени на типовые ответы и обработку однотипных заявок»</div>
+                <div class="pain-card">«Не понимаем, как правильно поставить задачу ИИ, чтобы получить точный и безопасный результат»</div>
+                <div class="pain-card">«Сложно быстро переводить технические формулировки инженеров в понятный язык для клиентов»</div>
+                <div class="pain-card">«Боимся нарушить правила работы с ПДн или получить некорректный ответ от модели»</div>
+              </div>
+            </div>
+          </details>
+
+          <details class="accordion__item">
+            <summary class="accordion__trigger">
+              <span class="accordion__icon">04</span>
+              <span>Ограничения и условия</span>
+              <span class="accordion__chevron"></span>
+            </summary>
+            <div class="accordion__body">
+              <ul class="bullet-list">
+                <li><strong>Длительность:</strong> 1,5 часа (5 мин знакомство → 15 мин теория LLM → 30 мин техники → 30 мин системные промпты → 10 мин итоги)</li>
+                <li><strong>Формат:</strong> Онлайн. 34 человека, 2 потока (учтён сменный график)</li>
+                <li><strong>Технические возможности:</strong> У всех участников есть доступ к Нейрошлюзу</li>
+                <li>Контент адаптирован под разные уровни подготовки</li>
+                <li>Предусмотрены бонусные материалы (чек-листы техник, примеры системных промптов)</li>
+                <li>После занятия — личные консультации с ИИ-проводниками на Точке роста</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENARIO -->
+    <section class="section section--alt" id="scenario">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">02 · Сценарий мастер-класса</span>
+          <h2>Решение запроса</h2>
+          <p class="section-desc">26 мая, 10:00–11:30 · Структура занятия с образовательными результатами</p>
+        </div>
+
+        <div class="disclaimer">
+          <strong>Дисклеймер:</strong> Мы не даём готовые решения «под ключ». Мы даём рабочие инструменты и принципы, чтобы вы приземлили их на свои рабочие задачи. Примеры адаптированы под вашу деятельность.
+        </div>
+
+        <p class="timeline-hint">Нажмите на этап, чтобы открыть детальное описание блока</p>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- BONUS -->
+    <section class="section" id="bonus">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">03 · Бонусные материалы</span>
+          <h2>Что получат участники после занятия</h2>
+          <p class="section-desc">Материалы для самостоятельного изучения и применения на практике</p>
+        </div>
+
+        <div class="bonus-grid">
+          <article class="bonus-card">
+            <div class="bonus-card__icon">01</div>
+            <h3>Описание техник + 6 продвинутых</h3>
+            <p>Все изученные на МК техники плюс Prompt Chaining, Self-Consistency, Role Playing, Generated Knowledge, ReAct, Constraint Prompting.</p>
+            <button class="btn btn--outline btn--sm" type="button" data-modal="bonusTechniquesModal">Открыть описание</button>
+          </article>
+          <article class="bonus-card">
+            <div class="bonus-card__icon">02</div>
+            <h3>Промпты для копирования</h3>
+            <p>Готовые примеры по 3 техникам промптинга и полный системный промпт для техподдержки.</p>
+            <button class="btn btn--outline btn--sm" type="button" data-modal="promptsModal">Смотреть промпты</button>
+          </article>
+          <article class="bonus-card">
+            <div class="bonus-card__icon">03</div>
+            <h3>Безопасность и курс</h3>
+            <p>3 правила безопасной работы с ИИ и рекомендация курса «Доверяй, но проверяй».</p>
+            <button class="btn btn--outline btn--sm" type="button" data-modal="safetyModal">Правила безопасности</button>
+          </article>
+          <article class="bonus-card">
+            <div class="bonus-card__icon">04</div>
+            <h3>Личные консультации</h3>
+            <p>Запись на индивидуальную встречу с ИИ-проводником на Точке роста для разбора своих кейсов.</p>
+            <a class="btn btn--outline btn--sm" href="https://afisha-university.rt.ru/ai_mentor" target="_blank" rel="noopener">Записаться</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section neuro" id="neurogateway">
+      <div class="container neuro__inner">
+        <div class="neuro__content">
+          <span class="section-tag">Инструменты Ростелекома</span>
+          <h2>Нейрошлюз для рабочих задач</h2>
+          <p>Единая точка доступа к ИИ-инструментам для команд: анализ, генерация, ассистенты и автоматизация повседневных процессов.</p>
+        </div>
+        <img class="neuro__stars" src="images/neurogateway-stars.png" width="120" height="120" alt="" aria-hidden="true">
+        <a class="btn btn--primary neuro__btn" href="https://ai.rt.ru" target="_blank" rel="noopener">Перейти в Нейрошлюз · ai.rt.ru</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__text">
+          <span class="section-tag">ИИ-проводники Ростелекома</span>
+          <h2>Официальный лендинг сообщества</h2>
+          <p>Записаться на консультацию, выбрать ментора или узнать больше о форматах обучения</p>
+          <a class="btn btn--primary" href="https://afisha-university.rt.ru/ai_mentor" target="_blank" rel="noopener">Перейти на сайт</a>
+        </div>
+        <div class="contact__qr">
+          <img class="qr qr--light" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fafisha-university.rt.ru%2Fai_mentor&color=7700FF" width="180" height="180" alt="QR-код на лендинг ИИ-проводников">
+          <img class="qr qr--dark" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fafisha-university.rt.ru%2Fai_mentor&color=E8E8EE&bgcolor=1D2533" width="180" height="180" alt="QR-код на лендинг ИИ-проводников">
+          <span>afisha-university.rt.ru/ai_mentor</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__cta-wrap">
+      <div class="container">
+        <div class="site-footer__cta">
+          <a class="site-footer__cta-icon" href="https://afisha-university.rt.ru/academy" target="_blank" rel="noopener" aria-label="Онлайн-университет">
+            <img src="https://static.tildacdn.com/tild6630-6432-4464-a466-386439373366/Frame_1321318178.svg" width="84" height="84" alt="">
+          </a>
+          <h2 class="site-footer__cta-title">Остался вопрос или есть идея?</h2>
+          <p class="site-footer__cta-text">
+            Напиши нам на почту команды обучения
+            <a href="mailto:university@rt.ru">university@rt.ru</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__main">
+      <div class="container">
+        <div class="site-footer__top">
+          <a class="site-footer__brand" href="https://university.rt.ru/" target="_blank" rel="noopener">
+            <img src="https://static.tildacdn.com/tild3266-3732-4363-a134-633665393335/Group_2087331510.svg" width="325" height="40" alt="Онлайн-университет и Точка роста">
+          </a>
+          <div class="site-footer__actions">
+            <a class="site-footer__pill" href="https://afisha-university.rt.ru/ai_mentor#rec2360057801" target="_blank" rel="noopener">Разобрать задачу</a>
+            <a class="site-footer__pill" href="https://ankt.cc/qAE3m7" target="_blank" rel="noopener">Обучить команду</a>
+          </div>
+        </div>
+
+        <div class="site-footer__divider" aria-hidden="true"></div>
+
+        <div class="site-footer__grid">
+          <div class="site-footer__col">
+            <p class="site-footer__heading">Корпоративные ресурсы</p>
+            <nav class="site-footer__links" aria-label="Корпоративные ресурсы">
+              <a href="https://university.rt.ru/" target="_blank" rel="noopener">Онлайн-университет</a>
+              <a href="https://www.portal.rt.ru/wps/myportal/Home/projects/Grow-up#/search/mentor" target="_blank" rel="noopener">Точка роста</a>
+              <a href="https://ai.rt.ru/" target="_blank" rel="noopener">Нейрошлюз</a>
+            </nav>
+          </div>
+
+          <div class="site-footer__col">
+            <a class="site-footer__heading site-footer__heading--link" href="https://afisha-university.rt.ru/afisha" target="_blank" rel="noopener">Контакты</a>
+            <nav class="site-footer__links" aria-label="Контакты">
+              <a href="mailto:darya.chetvergova@rt.ru">Куратор ИИ-сообщества, Дарья Четвергова: darya.chetvergova@rt.ru</a>
+              <a href="https://max.ru/join/ZPUm-NiwUX-FmQrOhg68OYbcHsm2gbDYLSQ2I5N8qmI" target="_blank" rel="noopener">Чат с ИИ-проводниками</a>
+              <a href="https://afisha-university.rt.ru/ai_mentor#rec2360964531" target="_blank" rel="noopener">Отзыв о работе ИИ-собщества</a>
+            </nav>
+          </div>
+        </div>
+
+        <p class="site-footer__copy">© Все права защищены. 2026, ПАО «Ростелеком».</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modalOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" id="modalClose" aria-label="Закрыть">×</button>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
